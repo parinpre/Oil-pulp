@@ -1,0 +1,6 @@
+{
+  "name": "Oil Price Thailand Pro",
+  "description": "Daily fuel prices and real-time adjustment alerts in Thailand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
